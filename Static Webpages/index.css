@@ -1,0 +1,110 @@
+:root {
+  --backgorund: #232830;
+  --white: #ffffff;
+  --primary-color: #ff7575;
+  --option-color: #909090;
+  --card-text-color: #0f1217;
+  --border-color: #4d4d4d;
+  --social-media-color: #4699e0;
+  --primary-font: "Poppins", sans-serif;
+  --secondary-font: "Recursive", sans-serif;
+}
+body {
+  background-color: var(--backgorund);
+  font-family: var(--primary-font);
+  font-weight: 400;
+  color: var(--white);
+}
+header {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-around;
+}
+ul {
+  list-style: none;
+  display: flex;
+  flex-direction: row;
+  padding: 0;
+}
+li {
+  padding: 10px;
+}
+.start-page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.start-page h1 {
+  color: var(--primary-color);
+  font-family: var(--secondary-font);
+  font-style: italic;
+  font-weight: 400;
+}
+.start-page img {
+  width: 10%;
+}
+.card-row {
+  padding-inline: 10vw;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+}
+.card {
+  margin: 1rem;
+  padding: 1.5rem;
+  width: 33%;
+  height: 20%;
+  background-color: var(--white);
+  color: var(--card-text-color);
+  border-radius: 22px;
+}
+.card-image {
+  height: 160px;
+  width: 100%;
+}
+.card-image img {
+  border-radius: 22px;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.card-options {
+  margin-top: 3rem;
+  height: 65px;
+  color: var(--option-color);
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-around;
+  padding-inline: 10vw;
+  font-family: var(--secondary-font);
+  font-style: italic;
+  font-weight: 400;
+}
+.category-listing {
+  border-top: var(--border-color) 3px solid;
+}
+.category-listing img {
+  width: 24px;
+  height: 25.09px;
+}
+.selected {
+  border-top: var(--primary-color) 2px solid;
+  color: var(--primary-color);
+}
+
+footer {
+  margin: 2rem;
+  padding: 2rem;
+  border-top: var(--border-color) 3px solid;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+}
+.social-media {
+  background-color: var(--social-media-color);
+  border-radius: 5px;
+  padding: 5px;
+}

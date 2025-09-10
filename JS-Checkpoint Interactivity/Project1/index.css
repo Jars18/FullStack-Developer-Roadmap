@@ -1,0 +1,98 @@
+:root {
+  --white: #f7f7f7;
+  --black: #252525;
+  --purple: #6c63ff;
+  --font: "Kanit", sans-serif;
+}
+body {
+  background-color: var(--white);
+  font-family: var(--font);
+}
+header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+nav {
+  gap: 16px;
+  width: 60vw;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+input {
+  width: 100%;
+}
+button {
+  cursor: pointer;
+}
+input,
+button {
+  border: none;
+  background-color: unset;
+}
+
+.dark-body {
+  background-color: var(--black);
+  color: var(--white);
+}
+
+.background-purple {
+  background-color: var(--purple);
+}
+
+.title {
+  font-size: 26px;
+  font-weight: 500;
+}
+
+.search-bar {
+  width: 60%;
+  border-radius: 5px;
+  border: 1px solid var(--purple);
+  padding-inline: 16px;
+  padding-block: 8px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.select-button input,
+button {
+  color: var(--white);
+  font-size: 18px;
+}
+.select-button {
+  width: 30%;
+  border-radius: 5px;
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+}
+.theme-button {
+  width: 50px;
+  border-radius: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.list-section {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-top: 2rem;
+}
+.list-item {
+  margin-block: 0.5rem;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  width: 80vw;
+}
+.checkbox {
+  width: 26px;
+  height: 26px;
+  border-radius: 2px;
+  border: 1px var(--purple);
+}
